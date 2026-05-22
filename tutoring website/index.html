@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoring with Ross</title>
+    <style>
+        :root {
+            --bg-color: #fdfbf7;
+            --card-bg: #ffffff;
+            --text-color: #2d3436;
+            --accent-green: #8a9a5b;
+        }
+
+        body { 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav { padding: 2rem 10%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--accent-green); }
+
+        .hero { padding: 4rem 10%; text-align: center; }
+        .hero-img { width: 100%; max-width: 500px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        
+        .cta-btn { 
+            display: inline-block; 
+            background: var(--accent-green); 
+            color: white; 
+            padding: 1rem 2.5rem; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        section { padding: 4rem 10%; }
+        .about-container { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 3rem; 
+            background: var(--card-bg); 
+            padding: 3rem; 
+            border-radius: 12px; 
+            border: 1px solid #eee;
+        }
+        .about-img { width: 100%; border-radius: 12px; }
+        
+        .contact-info { background: #f0f2ea; padding: 2rem; border-radius: 12px; text-align: center; }
+
+        @media (max-width: 768px) { .about-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Tutoring with Ross</div>
+    </nav>
+
+    <header class="hero">
+        <h1>Master Your Subjects with Confidence</h1>
+        <p>Private tutoring for high school Mathematics and Physics.</p>
+        <img src="lab.jpg" alt="Ross in the lab" class="hero-img">
+        <br>
+        <a href="mailto:rosssolomon7@gmail.com?subject=Tutoring Inquiry" class="cta-btn">Book a Lesson</a>
+    </header>
+
+    <section id="about">
+        <div class="about-container">
+            <img src="ross.jpg" alt="Ross and friend" class="about-img">
+            <div>
+                <h2>About Your Tutor</h2>
+                <p>I am a first-year undergraduate studying Statistics and Data Science at UCT. I currently tutor 6 other students from grade 6-12 in Maths and Physics for the higher grades. My current degree requires me to be on top of my math and physics in general and being so fresh out of high school, I just think I am able to communicate to students in a more “relatable” way than some of the older Tutors/Teachers, and I just think I could really help students grasp different concepts in a unique and practical way. We can also schedule a highly interactive online Microsoft Teams session to suit your calendar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>Email: <strong>rosssolomon7@gmail.com</strong></p>
+        <p>Phone: <strong>061 714 9744</strong></p>
+    </section>
+
+</body>
+</html>
